@@ -196,4 +196,5 @@ To replace the synthetic dataset with real shop exports without changing any mod
 - **Post-approval dispatch:** Optional WhatsApp Business API or SMTP integration triggered strictly after an owner clicks **Approve** in the Approval Queue.
 - **Stock-out & lost-sales adjustment:** Impute censored demand during zero-stock weeks (`current_stock == 0`) so forecasts do not underpredict fast-moving SKUs that ran out mid-week.
 #   T e x t i l e - p e r s o n a l - a s s i s s t a n t  
+ #   T e x t i l e - p e r s o n a l - a s s i s s t a n t  
  
