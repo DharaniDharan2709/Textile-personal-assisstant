@@ -1,0 +1,10 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+shop.db
+shop_data/answer_key/
+*.xlsx
+"@ | Out-File -FilePath .gitignore -Encoding utf8

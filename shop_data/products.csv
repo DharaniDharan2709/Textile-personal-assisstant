@@ -1,0 +1,429 @@
+product_code,product_name,category,size,color,purchase_cost,selling_price,date_received
+CSA01-GRN,Kalamkari Print,Cotton Saree,,Green,800,1160,2026-11-02
+CSA01-MAR,Kalamkari Print,Cotton Saree,,Maroon,800,1160,
+CSA01-NAV,Kalamkari Print,Cotton Saree,,Navy,800,1160,2026-10-19
+CSA01-PNK,Kalamkari Print,Cotton Saree,,Pink,800,1160,2026-08-10
+CSA02-GRY,Chettinad Cotton Checks,Cotton Saree,,Grey,1150,1810,2026-10-12
+CSA02-NAV,Chettinad Cotton Checks,Cotton Saree,,Navy,1150,1810,2026-11-16
+CSA02-PNK,Chettinad Cotton Checks,Cotton Saree,,Pink,1150,1810,2026-11-09
+CSA02-WHT,Chettinad Cotton Checks,Cotton Saree,,White,1150,1810,2026-09-21
+CSA03-GRN,Coimbatore Cotton Plain,Cotton Saree,,Green,800,1130,2026-11-09
+CSA03-MAR,Coimbatore Cotton Plain,Cotton Saree,,Maroon,800,1130,2026-11-23
+CSA03-NAV,Coimbatore Cotton Plain,Cotton Saree,,Navy,800,1130,2026-09-28
+CSA03-WHT,Coimbatore Cotton Plain,Cotton Saree,,White,800,1130,2026-11-16
+CSA04-GRN,Madurai Sungudi,Cotton Saree,,Green,900,1250,2026-11-16
+CSA04-GRY,Madurai Sungudi,Cotton Saree,,Grey,900,1250,2026-10-05
+CSA04-LIM,Madurai Sungudi,Cotton Saree,,Lime Green,900,1250,2026-10-19
+CSA04-PNK,Madurai Sungudi,Cotton Saree,,Pink,900,1250,2026-08-31
+CSA05-GRN,Handloom Cotton Stripes,Cotton Saree,,Green,900,1360,2026-11-23
+CSA05-MAR,Handloom Cotton Stripes,Cotton Saree,,Maroon,900,1360,2026-11-09
+CSA05-PNK,Handloom Cotton Stripes,Cotton Saree,,Pink,900,1360,2026-11-16
+CSA05-YEL,Handloom Cotton Stripes,Cotton Saree,,Yellow,900,1360,2026-11-23
+CSA06-GRN,Kota Doria Cotton,Cotton Saree,,Green,550,820,2026-09-28
+CSA06-NAV,Kota Doria Cotton,Cotton Saree,,navy,550,820,2026-11-16
+CSA06-WHT,Kota Doria Cotton,Cotton Saree,,White,550,820,2026-10-05
+CSA06-YEL,Kota Doria Cotton,Cotton Saree,,Yellow,550,820,2026-11-09
+CSA07-GRN,Linen Blend Daily Wear,Cotton Saree,,Green,500,790,2026-11-09
+CSA07-GRY,Linen Blend Daily Wear,Cotton Saree,,Grey,500,790,2026-11-23
+CSA07-MAR,Linen Blend Daily Wear,Cotton Saree,,Maroon,500,790,2026-10-05
+CSA07-YEL,Linen Blend Daily Wear,Cotton Saree,,Yellow,500,790,2026-09-21
+CSA08-GRN,Block Print Cotton,Cotton Saree,,Green,900,1320,2026-10-26
+CSA08-MAR,Block Print Cotton,Cotton Saree,,Maroon,900,1320,2026-11-09
+CSA08-NAV,Block Print Cotton,Cotton Saree,,Navy,900,1320,2026-10-05
+CSA08-YEL,Block Print Cotton,Cotton Saree,,Yellow,900,1320,2026-11-09
+KID01-BLU-10to12Y,Boys Cotton Shirt,Kids Wear,10-12Y,Blue,400,690,2026-11-09
+KID01-BLU-2to4Y,Boys Cotton Shirt,Kids Wear,2-4Y,Blu,400,690,2026-11-02
+KID01-BLU-4to6Y,Boys Cotton Shirt,Kids Wear,4-6Y,Blue,400,690,2026-09-28
+KID01-BLU-6to8Y,Boys Cotton Shirt,Kids Wear,6-8Y,Blue,400,690,2026-09-28
+KID01-BLU-8to10Y,Boys Cotton Shirt,Kids Wear,8-10Y,Blue,400,690,2026-11-16
+KID01-ORG-10to12Y,Boys Cotton Shirt,Kids Wear,10-12Y,Orange,400,690,2026-11-02
+KID01-ORG-2to4Y,Boys Cotton Shirt,Kids Wear,2-4Y,Orange,400,690,2026-11-02
+KID01-ORG-4to6Y,Boys Cotton Shirt,Kids Wear,4-6Y,Orange,400,690,2026-11-16
+KID01-ORG-6to8Y,Boys Cotton Shirt,Kids Wear,6-8Y,Orange,400,690,2026-11-09
+KID01-ORG-8to10Y,Boys Cotton Shirt,Kids Wear,8-10Y,Orange,400,690,2026-11-02
+KID01-PNK-10to12Y,Boys Cotton Shirt,Kids Wear,10-12Y,Pink,400,690,2026-11-02
+KID01-PNK-2to4Y,Boys Cotton Shirt,Kids Wear,2-4Y,Pink,400,690,2026-11-09
+KID01-PNK-4to6Y,Boys Cotton Shirt,Kids Wear,4-6Y,Pink,400,690,2026-11-16
+KID01-PNK-6to8Y,Boys Cotton Shirt,Kids Wear,6-8Y,Pink,400,690,2026-10-26
+KID01-PNK-8to10Y,Boys Cotton Shirt,Kids Wear,8-10Y,Pink,400,690,2026-11-02
+KID02-GRN-10to12Y,Girls Silk Pavadai,Kids Wear,10-12Y,Green,350,650,2026-09-21
+KID02-GRN-2to4Y,Girls Silk Pavadai,Kids Wear,2-4Y,Green,350,650,2026-10-26
+KID02-GRN-4to6Y,Girls Silk Pavadai,Kids Wear,4-6Y,Green,350,650,2026-10-19
+KID02-GRN-6to8Y,Girls Silk Pavadai,Kids Wear,6-8Y,Green,350,650,2026-11-02
+KID02-GRN-8to10Y,Girls Silk Pavadai,Kids Wear,8-10Y,Green,350,650,2026-11-02
+KID02-PNK-10to12Y,Girls Silk Pavadai,Kids Wear,10-12Y,Pink,350,650,2026-11-16
+KID02-PNK-2to4Y,Girls Silk Pavadai,Kids Wear,2-4Y,Pink,350,650,2026-11-09
+KID02-PNK-4to6Y,Girls Silk Pavadai,Kids Wear,4-6Y,Pink,350,650,2026-11-23
+KID02-PNK-6to8Y,Girls Silk Pavadai,Kids Wear,6-8Y,Pink,350,650,2026-10-12
+KID02-PNK-8to10Y,Girls Silk Pavadai,Kids Wear,8-10Y,Pink,350,650,2026-11-16
+KID02-RED-10to12Y,Girls Silk Pavadai,Kids Wear,10-12Y,Red,350,650,2026-11-09
+KID02-RED-2to4Y,Girls Silk Pavadai,Kids Wear,2-4Y,Red,350,650,2026-11-16
+KID02-RED-4to6Y,Girls Silk Pavadai,Kids Wear,4-6Y,Red,350,650,2026-11-02
+KID02-RED-6to8Y,Girls Silk Pavadai,Kids Wear,6-8Y,Red,350,650,2026-11-09
+KID02-RED-8to10Y,Girls Silk Pavadai,Kids Wear,8-10Y,Red,350,650,2026-11-09
+KID03-BLU-10to12Y,Boys Kurta Set,Kids Wear,10-12Y,Blue,550,920,2026-11-02
+KID03-BLU-2to4Y,Boys Kurta Set,Kids Wear,2-4Y,Blue,550,920,2026-11-09
+KID03-BLU-4to6Y,Boys Kurta Set,Kids Wear,4-6Y,Blue,550,920,2026-11-09
+KID03-BLU-6to8Y,Boys Kurta Set,Kids Wear,6-8Y,Blue,550,920,2026-11-09
+KID03-BLU-8to10Y,Boys Kurta Set,Kids Wear,8-10Y,Blue,550,920,2026-11-09
+KID03-ORG-10to12Y,Boys Kurta Set,Kids Wear,10-12Y,orange,550,920,2026-10-12
+KID03-ORG-2to4Y,Boys Kurta Set,Kids Wear,2-4Y,Orange,550,920,2026-06-22
+KID03-ORG-4to6Y,Boys Kurta Set,Kids Wear,4-6Y,Orange,550,920,2026-11-02
+KID03-ORG-6to8Y,Boys Kurta Set,Kids Wear,6-8Y,Orange,550,920,2026-11-16
+KID03-ORG-8to10Y,Boys Kurta Set,Kids Wear,8-10Y,Orange,550,920,2026-11-23
+KID03-RED-10to12Y,Boys Kurta Set,Kids Wear,10-12Y,Red,550,920,2026-10-26
+KID03-RED-2to4Y,Boys Kurta Set,Kids Wear,2-4Y,Red,550,920,2026-10-19
+KID03-RED-4to6Y,Boys Kurta Set,Kids Wear,4-6Y,Red,550,920,2026-11-02
+KID03-RED-6to8Y,Boys Kurta Set,Kids Wear,6-8Y,Red,550,920,2026-11-02
+KID03-RED-8to10Y,Boys Kurta Set,Kids Wear,8-10Y,Red,550,920,2026-10-26
+KID04-GRN-10to12Y,Girls Frock Cotton,Kids Wear,10-12Y,Green,300,470,2026-10-26
+KID04-GRN-2to4Y,Girls Frock Cotton,Kids Wear,2-4Y,Green,300,470,2026-10-26
+KID04-GRN-4to6Y,Girls Frock Cotton,Kids Wear,4-6Y,Green,300,470,2026-09-28
+KID04-GRN-6to8Y,Girls Frock Cotton,Kids Wear,6-8Y,Green,300,470,2026-11-09
+KID04-GRN-8to10Y,Girls Frock Cotton,Kids Wear,8-10Y,Green,300,470,2026-11-23
+KID04-PNK-10to12Y,Girls Frock Cotton,Kids Wear,10-12Y,Pink ,300,470,2026-11-16
+KID04-PNK-2to4Y,Girls Frock Cotton,Kids Wear,2-4Y,Pink,300,470,2026-10-19
+KID04-PNK-4to6Y,Girls Frock Cotton,Kids Wear,4-6Y,Pink,300,470,2026-11-16
+KID04-PNK-6to8Y,Girls Frock Cotton,Kids Wear,6-8Y,Pink,300,470,2026-11-09
+KID04-PNK-8to10Y,Girls Frock Cotton,Kids Wear,8-10Y,Pink,300,470,2026-10-05
+KID04-RED-10to12Y,Girls Frock Cotton,Kids Wear,10-12Y,Re,300,470,2026-11-16
+KID04-RED-2to4Y,Girls Frock Cotton,Kids Wear,2-4Y,Red,300,470,2026-11-16
+KID04-RED-4to6Y,Girls Frock Cotton,Kids Wear,4-6Y,Red,300,470,2026-11-09
+KID04-RED-6to8Y,Girls Frock Cotton,Kids Wear,6-8Y,Red,300,470,2026-11-16
+KID04-RED-8to10Y,Girls Frock Cotton,Kids Wear,8-10Y,Red,300,470,2026-11-23
+KID05-ORG-10to12Y,Boys Festive Dhoti Set,Kids Wear,10-12Y,orange,350,610,2026-09-28
+KID05-ORG-2to4Y,Boys Festive Dhoti Set,Kids Wear,2-4Y,Orange,350,610,2026-10-26
+KID05-ORG-4to6Y,Boys Festive Dhoti Set,Kids Wear,4-6Y,Orange,350,610,2026-10-19
+KID05-ORG-6to8Y,Boys Festive Dhoti Set,Kids Wear,6-8Y,Orange,350,610,2026-11-23
+KID05-ORG-8to10Y,Boys Festive Dhoti Set,Kids Wear,8-10Y,Orange,350,610,2026-09-28
+KID05-RED-10to12Y,Boys Festive Dhoti Set,Kids Wear,10-12Y,Red,350,610,
+KID05-RED-2to4Y,Boys Festive Dhoti Set,Kids Wear,2-4Y,Red,350,610,2026-11-16
+KID05-RED-4to6Y,Boys Festive Dhoti Set,Kids Wear,4-6Y,Red,350,610,2026-11-16
+KID05-RED-6to8Y,Boys Festive Dhoti Set,Kids Wear,6-8Y,Red,350,610,2026-11-09
+KID05-RED-8to10Y,Boys Festive Dhoti Set,Kids Wear,8-10Y,Red,350,610,
+KID05-YEL-10to12Y,Boys Festive Dhoti Set,Kids Wear,10-12Y,Yellow,350,610,2026-11-16
+KID05-YEL-2to4Y,Boys Festive Dhoti Set,Kids Wear,2-4Y,Yellow,350,610,2026-10-12
+KID05-YEL-4to6Y,Boys Festive Dhoti Set,Kids Wear,4-6Y,Yellow,350,610,2026-11-16
+KID05-YEL-6to8Y,Boys Festive Dhoti Set,Kids Wear,6-8Y,Yellow,350,610,2026-11-02
+KID05-YEL-8to10Y,Boys Festive Dhoti Set,Kids Wear,8-10Y,Yellow,350,610,2026-11-23
+KID06-BLU-10to12Y,Girls Lehenga Set,Kids Wear,10-12Y,Blue,350,620,2026-09-14
+KID06-BLU-2to4Y,Girls Lehenga Set,Kids Wear,2-4Y,Blue,350,620,
+KID06-BLU-4to6Y,Girls Lehenga Set,Kids Wear,4-6Y,Blue,350,620,2026-10-12
+KID06-BLU-6to8Y,Girls Lehenga Set,Kids Wear,6-8Y,Blue,350,620,2026-11-02
+KID06-BLU-8to10Y,Girls Lehenga Set,Kids Wear,8-10Y,Blue,350,620,2026-11-09
+KID06-PNK-10to12Y,Girls Lehenga Set,Kids Wear,10-12Y,Pink,350,620,2026-09-21
+KID06-PNK-2to4Y,Girls Lehenga Set,Kids Wear,2-4Y,Pink,350,620,2026-08-31
+KID06-PNK-4to6Y,Girls Lehenga Set,Kids Wear,4-6Y,Pink,350,620,2026-11-02
+KID06-PNK-6to8Y,Girls Lehenga Set,Kids Wear,6-8Y,Pink,350,620,2026-11-16
+KID06-PNK-8to10Y,Girls Lehenga Set,Kids Wear,8-10Y,Pink,350,620,2026-10-05
+KID06-RED-10to12Y,Girls Lehenga Set,Kids Wear,10-12Y,Red,350,620,2026-11-23
+KID06-RED-2to4Y,Girls Lehenga Set,Kids Wear,2-4Y,Red,350,620,2026-09-14
+KID06-RED-4to6Y,Girls Lehenga Set,Kids Wear,4-6Y,Red,350,620,2026-11-23
+KID06-RED-6to8Y,Girls Lehenga Set,Kids Wear,6-8Y,Red,350,620,2026-11-23
+KID06-RED-8to10Y,Girls Lehenga Set,Kids Wear,8-10Y,red,350,620,2026-10-26
+KID07-GRN-10to12Y,Kids T-shirt Pack,Kids Wear,10-12Y,Green,550,860,2026-09-21
+KID07-GRN-2to4Y,Kids T-shirt Pack,Kids Wear,2-4Y,Green,550,860,2026-09-07
+KID07-GRN-4to6Y,Kids T-shirt Pack,Kids Wear,4-6Y,Green,550,860,2026-11-16
+KID07-GRN-6to8Y,Kids T-shirt Pack,Kids Wear,6-8Y,Green,550,860,
+KID07-GRN-8to10Y,Kids T-shirt Pack,Kids Wear,8-10Y,Green,550,860,2026-08-24
+KID07-ORG-10to12Y,Kids T-shirt Pack,Kids Wear,10-12Y,Orange,550,860,2026-04-13
+KID07-ORG-2to4Y,Kids T-shirt Pack,Kids Wear,2-4Y,Orange,550,860,2026-01-19
+KID07-ORG-4to6Y,Kids T-shirt Pack,Kids Wear,4-6Y,orange,550,860,2026-09-21
+KID07-ORG-6to8Y,Kids T-shirt Pack,Kids Wear,6-8Y,Orange,550,860,2026-10-19
+KID07-ORG-8to10Y,Kids T-shirt Pack,Kids Wear,8-10Y,Orange,550,860,2026-09-07
+KID07-ORG-8to10Y,Kids T-shirt Pack,Kids Wear,8-10Y,Orange,550,860,2026-09-07
+KID07-RED-10to12Y,Kids T-shirt Pack,Kids Wear,10-12Y,Red,550,860,2026-05-18
+KID07-RED-2to4Y,Kids T-shirt Pack,Kids Wear,2-4Y,Red,550,860,2026-11-16
+KID07-RED-4to6Y,Kids T-shirt Pack,Kids Wear,4-6Y,Red,550,860,2026-10-19
+KID07-RED-6to8Y,Kids T-shirt Pack,Kids Wear,6-8Y,Red,550,860,2026-06-15
+KID07-RED-8to10Y,Kids T-shirt Pack,Kids Wear,8-10Y,Red,550,860,2026-11-23
+KID08-GRN-10to12Y,Kids Ethnic Jacket Set,Kids Wear,10-12Y,Green,600,1120,2026-10-19
+KID08-GRN-2to4Y,Kids Ethnic Jacket Set,Kids Wear,2-4Y,Green,600,1120,2026-11-09
+KID08-GRN-4to6Y,Kids Ethnic Jacket Set,Kids Wear,4-6Y,Green,600,1120,2026-11-23
+KID08-GRN-6to8Y,Kids Ethnic Jacket Set,Kids Wear,6-8Y,Green,600,1120,2026-11-16
+KID08-GRN-8to10Y,Kids Ethnic Jacket Set,Kids Wear,8-10Y,Green,600,1120,2026-11-09
+KID08-PNK-10to12Y,Kids Ethnic Jacket Set,Kids Wear,10-12Y,Pink,600,1120,2026-11-09
+KID08-PNK-2to4Y,Kids Ethnic Jacket Set,Kids Wear,2-4Y,Pink,600,1120,2026-09-14
+KID08-PNK-4to6Y,Kids Ethnic Jacket Set,Kids Wear,4-6Y,Pink,600,1120,2026-11-02
+KID08-PNK-6to8Y,Kids Ethnic Jacket Set,Kids Wear,6-8Y,Pink,600,1120,2026-11-23
+KID08-PNK-8to10Y,Kids Ethnic Jacket Set,Kids Wear,8-10Y,Pink,600,1120,2026-11-16
+KID08-RED-10to12Y,Kids Ethnic Jacket Set,Kids Wear,10-12Y,Red,600,1120,2026-09-07
+KID08-RED-2to4Y,Kids Ethnic Jacket Set,Kids Wear,2-4Y,Red,600,1120,2026-11-09
+KID08-RED-4to6Y,Kids Ethnic Jacket Set,Kids Wear,4-6Y,Red,600,1120,2026-11-09
+KID08-RED-6to8Y,Kids Ethnic Jacket Set,Kids Wear,6-8Y,Red,600,1120,2026-10-19
+KID08-RED-8to10Y,Kids Ethnic Jacket Set,Kids Wear,8-10Y,Red,600,1120,2026-11-16
+KUR01-CRM-L,Cotton Straight Kurta,Kurta,L,Cream,500,770,2026-11-16
+KUR01-CRM-M,Cotton Straight Kurta,Kurta,M,Cream,500,770,2026-11-02
+KUR01-CRM-S,Cotton Straight Kurta,Kurta,S,Cream,500,770,2026-08-31
+KUR01-CRM-XL,Cotton Straight Kurta,Kurta,XL,Cream,500,770,2026-11-23
+KUR01-CRM-XXL,Cotton Straight Kurta,Kurta,XXL,Cream,500,770,2026-08-31
+KUR01-MAR-L,Cotton Straight Kurta,Kurta,L,Maroon,500,770,2026-11-16
+KUR01-MAR-M,Cotton Straight Kurta,Kurta,M,Maroon,500,770,2026-11-02
+KUR01-MAR-S,Cotton Straight Kurta,Kurta,S,Maroon,500,770,2026-11-16
+KUR01-MAR-XL,Cotton Straight Kurta,Kurta,XL,Maron,500,770,2026-11-02
+KUR01-MAR-XXL,Cotton Straight Kurta,Kurta,XXL,Maroon,500,770,2026-07-20
+KUR01-WHT-L,Cotton Straight Kurta,Kurta,L,White,500,770,2026-11-09
+KUR01-WHT-M,Cotton Straight Kurta,Kurta,M,White,500,770,2026-11-02
+KUR01-WHT-S,Cotton Straight Kurta,Kurta,S,White,500,770,2026-11-02
+KUR01-WHT-XL,Cotton Straight Kurta,Kurta,XL,White,500,770,2026-05-25
+KUR01-WHT-XXL,Cotton Straight Kurta,Kurta,XXL,White,500,770,2026-11-16
+KUR02-CRM-L,Silk Blend Festive Kurta,Kurta,L,Cream,700,1100,2026-11-02
+KUR02-CRM-M,Silk Blend Festive Kurta,Kurta,M,Cream,700,1100,2026-11-09
+KUR02-CRM-S,Silk Blend Festive Kurta,Kurta,S,Cream,700,1100,2026-09-28
+KUR02-CRM-XL,Silk Blend Festive Kurta,Kurta,XL,Cream,700,1100,2026-11-09
+KUR02-CRM-XXL,Silk Blend Festive Kurta,Kurta,XXL,Cream,700,1100,2026-09-14
+KUR02-GRN-L,Silk Blend Festive Kurta,Kurta,L,Green,700,1100,2026-11-23
+KUR02-GRN-M,Silk Blend Festive Kurta,Kurta,M,Green,700,1100,2026-11-09
+KUR02-GRN-S,Silk Blend Festive Kurta,Kurta,S,Green,700,1100,2026-11-23
+KUR02-GRN-XL,Silk Blend Festive Kurta,Kurta,XL,Green,700,1100,2026-09-28
+KUR02-GRN-XXL,Silk Blend Festive Kurta,Kurta,XXL,Green,700,1100,2026-08-03
+KUR02-WHT-L,Silk Blend Festive Kurta,Kurta,L,White,700,1100,2026-09-28
+KUR02-WHT-M,Silk Blend Festive Kurta,Kurta,M,White,700,1100,2026-11-23
+KUR02-WHT-S,Silk Blend Festive Kurta,Kurta,S,White,700,1100,2026-11-09
+KUR02-WHT-XL,Silk Blend Festive Kurta,Kurta,XL,White,700,1100,2026-08-31
+KUR02-WHT-XXL,Silk Blend Festive Kurta,Kurta,XXL,White,700,1100,2026-11-16
+KUR03-BLK-L,Chikankari Kurta,Kurta,L,Black,550,920,2026-10-26
+KUR03-BLK-M,Chikankari Kurta,Kurta,M,Black,550,920,2026-11-09
+KUR03-BLK-S,Chikankari Kurta,Kurta,S,Black,550,920,2026-11-09
+KUR03-BLK-XL,Chikankari Kurta,Kurta,XL,Black,550,920,2026-11-09
+KUR03-BLK-XXL,Chikankari Kurta,Kurta,XXL,Black,550,920,2026-11-09
+KUR03-CRM-L,Chikankari Kurta,Kurta,L,Cream,550,920,2026-09-28
+KUR03-CRM-M,Chikankari Kurta,Kurta,M,Cream,550,920,2026-10-26
+KUR03-CRM-S,Chikankari Kurta,Kurta,S,Cream,550,920,2026-08-31
+KUR03-CRM-XL,Chikankari Kurta,Kurta,XL,Cream,550,920,2026-11-23
+KUR03-CRM-XXL,Chikankari Kurta,Kurta,XXL,Cream,550,920,2026-11-09
+KUR03-NAV-L,Chikankari Kurta,Kurta,L,Navy,550,920,2026-11-23
+KUR03-NAV-M,Chikankari Kurta,Kurta,M,Navy,550,920,2026-08-31
+KUR03-NAV-S,Chikankari Kurta,Kurta,S,Navy,550,920,2026-11-23
+KUR03-NAV-XL,Chikankari Kurta,Kurta,XL,Navy,550,920,2026-11-16
+KUR03-NAV-XXL,Chikankari Kurta,Kurta,XXL,Navy,550,920,2026-09-21
+KUR04-CRM-L,Short Kurta Daily,Kurta,L,Cream,400,680,2026-11-23
+KUR04-CRM-M,Short Kurta Daily,Kurta,M,Cream,400,680,2026-11-23
+KUR04-CRM-S,Short Kurta Daily,Kurta,S,cream,400,680,2026-10-19
+KUR04-CRM-XL,Short Kurta Daily,Kurta,XL,Cream,400,680,2026-11-02
+KUR04-CRM-XXL,Short Kurta Daily,Kurta,XXL,Cream,400,680,2026-10-19
+KUR04-MAR-L,Short Kurta Daily,Kurta,L,Maroon,400,680,2026-11-02
+KUR04-MAR-M,Short Kurta Daily,Kurta,M,Maroon,400,680,2026-11-23
+KUR04-MAR-S,Short Kurta Daily,Kurta,S,Maroon,400,680,2026-10-26
+KUR04-MAR-XL,Short Kurta Daily,Kurta,XL,Maroon,400,680,2026-11-23
+KUR04-MAR-XXL,Short Kurta Daily,Kurta,XXL,Maroon,400,680,2026-11-23
+KUR04-WHT-L,Short Kurta Daily,Kurta,L,White,400,680,2026-11-09
+KUR04-WHT-M,Short Kurta Daily,Kurta,M,White,400,680,2026-11-23
+KUR04-WHT-S,Short Kurta Daily,Kurta,S,White,400,680,2026-11-16
+KUR04-WHT-XL,Short Kurta Daily,Kurta,XL,White,400,680,2026-11-09
+KUR04-WHT-XXL,Short Kurta Daily,Kurta,XXL,White,400,680,2026-11-09
+KUR05-GRN-L,Jacquard Festive Kurta,Kurta,L,Green,700,1280,2026-11-16
+KUR05-GRN-M,Jacquard Festive Kurta,Kurta,M,Green,700,1280,2026-11-16
+KUR05-GRN-S,Jacquard Festive Kurta,Kurta,S,Green,700,1280,2026-11-23
+KUR05-GRN-XL,Jacquard Festive Kurta,Kurta,XL,Green,700,1280,2026-11-23
+KUR05-GRN-XXL,Jacquard Festive Kurta,Kurta,XXL,Green,700,1280,2026-10-19
+KUR05-MAR-L,Jacquard Festive Kurta,Kurta,L,Maroon,700,1280,2026-11-16
+KUR05-MAR-M,Jacquard Festive Kurta,Kurta,M,Maroon,700,1280,2026-11-16
+KUR05-MAR-S,Jacquard Festive Kurta,Kurta,S,Maroon,700,1280,2026-11-09
+KUR05-MAR-XL,Jacquard Festive Kurta,Kurta,XL,Maroon,700,1280,2026-11-09
+KUR05-MAR-XXL,Jacquard Festive Kurta,Kurta,XXL,Maroon,700,1280,2026-09-07
+KUR05-WHT-L,Jacquard Festive Kurta,Kurta,L,White,700,1280,2026-10-05
+KUR05-WHT-M,Jacquard Festive Kurta,Kurta,M,White ,700,1280,2026-11-02
+KUR05-WHT-S,Jacquard Festive Kurta,Kurta,S,White,700,1280,2026-10-05
+KUR05-WHT-XL,Jacquard Festive Kurta,Kurta,XL,White,700,1280,2026-11-02
+KUR05-WHT-XXL,Jacquard Festive Kurta,Kurta,XXL,White,700,1280,2026-11-16
+KUR06-CRM-L,Nehru Kurta Set,Kurta,L,Cream,800,1420,2026-11-16
+KUR06-CRM-M,Nehru Kurta Set,Kurta,M,cream,800,1420,2026-09-14
+KUR06-CRM-S,Nehru Kurta Set,Kurta,S,Cream,800,1420,2026-10-26
+KUR06-CRM-XL,Nehru Kurta Set,Kurta,XL,Cream,800,1420,2026-11-09
+KUR06-CRM-XXL,Nehru Kurta Set,Kurta,XXL,Cream,800,1420,
+KUR06-MAR-L,Nehru Kurta Set,Kurta,L,Maroon,800,1420,2026-11-16
+KUR06-MAR-M,Nehru Kurta Set,Kurta,M,Maroon,800,1420,2026-11-09
+KUR06-MAR-S,Nehru Kurta Set,Kurta,S,Maroon,800,1420,2026-11-23
+KUR06-MAR-XL,Nehru Kurta Set,Kurta,XL,Maroon,800,1420,2026-07-06
+KUR06-MAR-XXL,Nehru Kurta Set,Kurta,XXL,Maroon,800,1420,2026-11-16
+KUR06-NAV-L,Nehru Kurta Set,Kurta,L,Navy,800,1420,2026-10-26
+KUR06-NAV-M,Nehru Kurta Set,Kurta,M,Navy,800,1420,2026-11-09
+KUR06-NAV-S,Nehru Kurta Set,Kurta,S,Navy,800,1420,2026-11-16
+KUR06-NAV-XL,Nehru Kurta Set,Kurta,XL,Navy,800,1420,2026-10-12
+KUR06-NAV-XXL,Nehru Kurta Set,Kurta,XXL,Navy,800,1420,2026-11-16
+SHI01-BLK-L,Cotton Formal Plain,Shirt,L,Black,650,1010,2026-11-02
+SHI01-BLK-M,Cotton Formal Plain,Shirt,M,Black,650,1010,2026-11-02
+SHI01-BLK-S,Cotton Formal Plain,Shirt,S,Black,650,1010,2026-10-26
+SHI01-BLK-XL,Cotton Formal Plain,Shirt,XL,Black,650,1010,2026-10-12
+SHI01-BLK-XXL,Cotton Formal Plain,Shirt,XXL,Black,650,1010,2026-11-23
+SHI01-NAV-L,Cotton Formal Plain,Shirt,L,Navy,650,1010,2026-11-02
+SHI01-NAV-M,Cotton Formal Plain,Shirt,M,Navy,650,1010,2026-11-09
+SHI01-NAV-S,Cotton Formal Plain,Shirt,S,Navy,650,1010,2026-11-02
+SHI01-NAV-XL,Cotton Formal Plain,Shirt,XL,Navy,650,1010,2026-11-16
+SHI01-NAV-XXL,Cotton Formal Plain,Shirt,XXL,Navy,650,1010,2026-11-16
+SHI01-WHT-L,Cotton Formal Plain,Shirt,L,White,650,1010,2026-11-09
+SHI01-WHT-M,Cotton Formal Plain,Shirt,M,White ,650,1010,2026-11-02
+SHI01-WHT-S,Cotton Formal Plain,Shirt,S,White,650,1010,2026-11-02
+SHI01-WHT-XL,Cotton Formal Plain,Shirt,XL,White,650,1010,2026-11-16
+SHI01-WHT-XXL,Cotton Formal Plain,Shirt,XXL,White,650,1010,2026-11-09
+SHI02-GRY-L,Linen Casual,Shirt,L,Grey,600,1080,2026-11-02
+SHI02-GRY-M,Linen Casual,Shirt,M,Grey,600,1080,2026-10-26
+SHI02-GRY-S,Linen Casual,Shirt,S,Grey,600,1080,2026-10-12
+SHI02-GRY-XL,Linen Casual,Shirt,XL,Grey,600,1080,
+SHI02-GRY-XXL,Linen Casual,Shirt,XXL,Grey,600,1080,2026-09-21
+SHI02-NAV-L,Linen Casual,Shirt,L,Navy,600,1080,2026-11-23
+SHI02-NAV-M,Linen Casual,Shirt,M,Navy,600,1080,2026-11-23
+SHI02-NAV-S,Linen Casual,Shirt,S,Navy,600,1080,2026-11-09
+SHI02-NAV-XL,Linen Casual,Shirt,XL,Navy,600,1080,2026-11-16
+SHI02-NAV-XXL,Linen Casual,Shirt,XXL,Navy,600,1080,2026-07-27
+SHI02-WHT-L,Linen Casual,Shirt,L,White,600,1080,2026-11-02
+SHI02-WHT-M,Linen Casual,Shirt,M,White,600,1080,2026-11-09
+SHI02-WHT-S,Linen Casual,Shirt,S,Whie,600,1080,2026-11-02
+SHI02-WHT-XL,Linen Casual,Shirt,XL,White,600,1080,2026-10-05
+SHI02-WHT-XXL,Linen Casual,Shirt,XXL,White,600,1080,2026-09-21
+SHI03-MAR-L,Checked Cotton,Shirt,L,Maroon,500,920,2023-06-05
+SHI03-MAR-M,Checked Cotton,Shirt,M,Maroon,500,920,2022-09-14
+SHI03-MAR-S,Checked Cotton,Shirt,S,Maroon,500,920,2022-11-05
+SHI03-MAR-XL,Checked Cotton,Shirt,XL,Maroon,500,920,2023-05-20
+SHI03-MAR-XXL,Checked Cotton,Shirt,XXL,Maroon,500,920,2022-11-03
+SHI03-SKY-L,Checked Cotton,Shirt,L,Sky Blue,500,920,2022-08-09
+SHI03-SKY-M,Checked Cotton,Shirt,M,Sky Blue,500,920,
+SHI03-SKY-S,Checked Cotton,Shirt,S,sky blue,500,920,2022-11-03
+SHI03-SKY-XL,Checked Cotton,Shirt,XL,Sky Blue ,500,920,2022-09-30
+SHI03-SKY-XXL,Checked Cotton,Shirt,XXL,Sky Blue,500,920,2022-11-01
+SHI03-WHT-L,Checked Cotton,Shirt,L,White,500,920,2022-07-01
+SHI03-WHT-M,Checked Cotton,Shirt,M,White,500,920,2023-06-03
+SHI03-WHT-S,Checked Cotton,Shirt,S,White,500,920,2022-08-17
+SHI03-WHT-XL,Checked Cotton,Shirt,XL,White,500,920,2022-08-21
+SHI03-WHT-XXL,Checked Cotton,Shirt,XXL,White,500,920,2022-10-28
+SHI04-BLK-L,Oxford Weave,Shirt,L,Black,550,880,2026-10-12
+SHI04-BLK-M,Oxford Weave,Shirt,M,Black,550,880,2026-11-23
+SHI04-BLK-S,Oxford Weave,Shirt,S,Black,550,880,2026-08-24
+SHI04-BLK-XL,Oxford Weave,Shirt,XL,Black,550,880,2026-11-09
+SHI04-BLK-XXL,Oxford Weave,Shirt,XXL,Black,550,880,2026-08-31
+SHI04-GRY-L,Oxford Weave,Shirt,L,Grey,550,880,2026-10-05
+SHI04-GRY-M,Oxford Weave,Shirt,M,Grey,550,880,2026-10-26
+SHI04-GRY-S,Oxford Weave,Shirt,S,Gey,550,880,2026-05-11
+SHI04-GRY-XL,Oxford Weave,Shirt,XL,Grey,550,880,2026-07-27
+SHI04-GRY-XXL,Oxford Weave,Shirt,XXL,Grey,550,880,2026-10-19
+SHI04-NAV-L,Oxford Weave,Shirt,L,Navy,550,880,2026-11-23
+SHI04-NAV-M,Oxford Weave,Shirt,M,Navy,550,880,2026-11-16
+SHI04-NAV-S,Oxford Weave,Shirt,S,Navy,550,880,2026-11-16
+SHI04-NAV-XL,Oxford Weave,Shirt,XL,Navy,550,880,2026-11-23
+SHI04-NAV-XXL,Oxford Weave,Shirt,XXL,Navy,550,880,
+SHI05-GRY-L,Printed Casual,Shirt,L,Grey,650,1170,2026-11-23
+SHI05-GRY-M,Printed Casual,Shirt,M,Grey,650,1170,2026-11-09
+SHI05-GRY-S,Printed Casual,Shirt,S,Grey,650,1170,2026-09-07
+SHI05-GRY-XL,Printed Casual,Shirt,XL,Grey,650,1170,2026-11-02
+SHI05-GRY-XXL,Printed Casual,Shirt,XXL,Grey,650,1170,2026-11-02
+SHI05-NAV-L,Printed Casual,Shirt,L,Navy,650,1170,2026-11-16
+SHI05-NAV-M,Printed Casual,Shirt,M,Navy,650,1170,2026-11-02
+SHI05-NAV-S,Printed Casual,Shirt,S,Navy,650,1170,2026-11-16
+SHI05-NAV-XL,Printed Casual,Shirt,XL,Navy,650,1170,2026-11-16
+SHI05-NAV-XXL,Printed Casual,Shirt,XXL,Navy,650,1170,2026-10-19
+SHI05-WHT-L,Printed Casual,Shirt,L,White,650,1170,2026-10-26
+SHI05-WHT-M,Printed Casual,Shirt,M,White,650,1170,
+SHI05-WHT-S,Printed Casual,Shirt,S,White,650,1170,2026-11-02
+SHI05-WHT-XL,Printed Casual,Shirt,XL,White,650,1170,2026-10-19
+SHI05-WHT-XXL,Printed Casual,Shirt,XXL,White,650,1170,2026-10-19
+SHI06-MAR-L,Striped Formal,Shirt,L,Maroon,600,990,2026-11-16
+SHI06-MAR-M,Striped Formal,Shirt,M,Maroon,600,990,2026-11-02
+SHI06-MAR-S,Striped Formal,Shirt,S,Maroon,600,990,2026-11-02
+SHI06-MAR-XL,Striped Formal,Shirt,XL,Maroon,600,990,2026-10-12
+SHI06-MAR-XXL,Striped Formal,Shirt,XXL,Maroon,600,990,2025-09-08
+SHI06-NAV-L,Striped Formal,Shirt,L,Navy,600,990,2026-11-16
+SHI06-NAV-M,Striped Formal,Shirt,M,Navy ,600,990,2026-11-09
+SHI06-NAV-S,Striped Formal,Shirt,S,Navy,600,990,2026-11-09
+SHI06-NAV-XL,Striped Formal,Shirt,XL,Navy,600,990,2026-11-09
+SHI06-NAV-XXL,Striped Formal,Shirt,XXL,Navy,600,990,2026-10-26
+SHI06-SKY-L,Striped Formal,Shirt,L,Sky Blue,600,990,2026-11-02
+SHI06-SKY-M,Striped Formal,Shirt,M,Sky Blue,600,990,2026-11-09
+SHI06-SKY-S,Striped Formal,Shirt,S,Sky Blue,600,990,2026-11-02
+SHI06-SKY-XL,Striped Formal,Shirt,XL,Sky Blue,600,990,2026-11-09
+SHI06-SKY-XXL,Striped Formal,Shirt,XXL,sky blue,600,990,2026-11-16
+SHI07-BLK-L,Half Sleeve Cotton,Shirt,L,Black,400,730,
+SHI07-BLK-M,Half Sleeve Cotton,Shirt,M,Black,400,730,2026-09-21
+SHI07-BLK-S,Half Sleeve Cotton,Shirt,S,Black,400,730,2026-07-20
+SHI07-BLK-XL,Half Sleeve Cotton,Shirt,XL,Black ,400,730,2026-07-27
+SHI07-BLK-XXL,Half Sleeve Cotton,Shirt,XXL,Black,400,730,2026-08-03
+SHI07-GRY-L,Half Sleeve Cotton,Shirt,L,Grey,400,730,2026-08-03
+SHI07-GRY-M,Half Sleeve Cotton,Shirt,M,Grey,400,730,2026-09-07
+SHI07-GRY-S,Half Sleeve Cotton,Shirt,S,Grey,400,730,2026-11-23
+SHI07-GRY-XL,Half Sleeve Cotton,Shirt,XL,Grey,400,730,2026-11-16
+SHI07-GRY-XXL,Half Sleeve Cotton,Shirt,XXL,Grey,400,730,2026-07-06
+SHI07-NAV-L,Half Sleeve Cotton,Shirt,L,Navy,400,730,2026-10-05
+SHI07-NAV-M,Half Sleeve Cotton,Shirt,M,Navy,400,730,2026-11-02
+SHI07-NAV-S,Half Sleeve Cotton,Shirt,S,Navy,400,730,2026-08-17
+SHI07-NAV-XL,Half Sleeve Cotton,Shirt,XL,Navy,400,730,2026-06-29
+SHI07-NAV-XXL,Half Sleeve Cotton,Shirt,XXL,Navy,400,730,2026-10-19
+SHI08-MAR-L,Mandarin Collar,Shirt,L,Maroon,450,810,2026-08-17
+SHI08-MAR-M,Mandarin Collar,Shirt,M,Maroon,450,810,2026-11-16
+SHI08-MAR-S,Mandarin Collar,Shirt,S,Maroon,450,810,2024-07-02
+SHI08-MAR-XL,Mandarin Collar,Shirt,XL,Maroon,450,810,2026-11-23
+SHI08-MAR-XXL,Mandarin Collar,Shirt,XXL,Maroon,450,810,
+SHI08-NAV-L,Mandarin Collar,Shirt,L,Navy,450,810,2026-11-23
+SHI08-NAV-M,Mandarin Collar,Shirt,M,Navy,450,810,2026-09-21
+SHI08-NAV-S,Mandarin Collar,Shirt,S,Navy,450,810,2026-10-26
+SHI08-NAV-XL,Mandarin Collar,Shirt,XL,Navy,450,810,2026-11-16
+SHI08-NAV-XXL,Mandarin Collar,Shirt,XXL,Navy,450,810,2026-11-09
+SHI08-WHT-L,Mandarin Collar,Shirt,L,White,450,810,2026-11-16
+SHI08-WHT-M,Mandarin Collar,Shirt,M,White,450,810,2026-10-05
+SHI08-WHT-S,Mandarin Collar,Shirt,S,White,450,810,2026-11-02
+SHI08-WHT-XL,Mandarin Collar,Shirt,XL,White,450,810,2026-11-02
+SHI08-WHT-XXL,Mandarin Collar,Shirt,XXL,White,450,810,2026-11-09
+SSA01-MAR,Kanchipuram Zari Border,Silk Saree,,Maroon,7550,10310,2026-11-16
+SSA01-MUS,Kanchipuram Zari Border,Silk Saree,,Mustard,7550,10310,2026-11-16
+SSA01-ORG,Kanchipuram Zari Border,Silk Saree,,Orange,7550,10310,2026-11-23
+SSA01-PNK,Kanchipuram Zari Border,Silk Saree,,Pnk,7550,10310,2026-11-16
+SSA01-PUR,Kanchipuram Zari Border,Silk Saree,,Purple,7550,10310,2026-11-23
+SSA02-GRN,Kanchipuram Temple Border,Silk Saree,,Green,5450,7390,2026-11-16
+SSA02-LIM,Kanchipuram Temple Border,Silk Saree,,Lime Green,5450,7390,2026-10-19
+SSA02-PNK,Kanchipuram Temple Border,Silk Saree,,Pink,5450,7390,2026-07-27
+SSA02-PUR,Kanchipuram Temple Border,Silk Saree,,Purple,5450,7390,2026-11-16
+SSA02-RBL,Kanchipuram Temple Border,Silk Saree,,Royal Blue,5450,7390,2026-10-26
+SSA03-BLK,Soft Silk Checks,Silk Saree,,Black,2900,4130,2026-11-09
+SSA03-MUS,Soft Silk Checks,Silk Saree,,Mustard,2900,4130,
+SSA03-ORG,Soft Silk Checks,Silk Saree,,Orange,2900,4130,2026-11-16
+SSA03-PNK,Soft Silk Checks,Silk Saree,,Pink,2900,4130,2026-11-09
+SSA03-RBL,Soft Silk Checks,Silk Saree,,Royal Blue,2900,4130,2026-11-02
+SSA04-GRN,Banarasi Brocade,Silk Saree,,Green,3750,5140,2026-11-16
+SSA04-GRN,Banarasi Brocade,Silk Saree,,Green,3750,5140,2026-11-16
+SSA04-MAR,Banarasi Brocade,Silk Saree,,Maroon,3750,5140,2026-11-23
+SSA04-MUS,Banarasi Brocade,Silk Saree,,Mustard,3750,5140,2026-11-09
+SSA04-ORG,Banarasi Brocade,Silk Saree,,Orange,3750,5140,2026-11-09
+SSA04-PNK,Banarasi Brocade,Silk Saree,,Pink,3750,5140,2026-11-09
+SSA05-GRN,Mysore Silk Plain,Silk Saree,,Green,3350,4590,2022-11-17
+SSA05-MAR,Mysore Silk Plain,Silk Saree,,Maroon,3350,4590,2022-12-05
+SSA05-PNK,Mysore Silk Plain,Silk Saree,,Pink,3350,4590,2022-11-24
+SSA05-PUR,Mysore Silk Plain,Silk Saree,,Purple,3350,4590,2022-11-02
+SSA05-RBL,Mysore Silk Plain,Silk Saree,,Royal Blue,3350,4590,2023-06-08
+SSA06-BLK,Arani Silk Stripes,Silk Saree,,Black,7750,10530,2026-05-11
+SSA06-MAR,Arani Silk Stripes,Silk Saree,,Maroon,7750,10530,2026-11-16
+SSA06-PNK,Arani Silk Stripes,Silk Saree,,Pink,7750,10530,2026-09-28
+SSA06-PUR,Arani Silk Stripes,Silk Saree,,Purple,7750,10530,2026-10-05
+SSA06-RBL,Arani Silk Stripes,Silk Saree,,Royal Blue,7750,10530,2026-11-23
+SSA07-GRN,Kanchipuram Peacock Motif,Silk Saree,,Green,7550,10330,2026-10-19
+SSA07-GRN,Kanchipuram Peacock Motif,Silk Saree,,Green,7550,10330,2026-10-19
+SSA07-MAR,Kanchipuram Peacock Motif,Silk Saree,,Maroon,7550,10330,2026-10-05
+SSA07-MUS,Kanchipuram Peacock Motif,Silk Saree,,Mustard,7550,10330,
+SSA07-MUS,Kanchipuram Peacock Motif,Silk Saree,,Mustard,7550,10330,
+SSA07-PNK,Kanchipuram Peacock Motif,Silk Saree,,Pink,7550,10330,2026-10-05
+SSA07-PUR,Kanchipuram Peacock Motif,Silk Saree,,Purple,7550,10330,2026-11-23
+SSA08-GRN,Bridal Pattu Heavy Zari,Silk Saree,,Green,6650,9200,2022-10-12
+SSA08-MAR,Bridal Pattu Heavy Zari,Silk Saree,,Maroon,6650,9200,
+SSA08-MUS,Bridal Pattu Heavy Zari,Silk Saree,,Mustard,6650,9200,2023-06-03
+SSA08-PUR,Bridal Pattu Heavy Zari,Silk Saree,,Purple,6650,9200,2023-03-27
+SSA08-RBL,Bridal Pattu Heavy Zari,Silk Saree,,Royal Blue,6650,9200,
+SSA09-GRN,Dharmavaram Silk Contrast,Silk Saree,,Green,4000,5230,
+SSA09-MUS,Dharmavaram Silk Contrast,Silk Saree,,Mustard,4000,5230,2022-08-05
+SSA09-PNK,Dharmavaram Silk Contrast,Silk Saree,,Pink,4000,5230,2022-07-08
+SSA09-PUR,Dharmavaram Silk Contrast,Silk Saree,,Purple,4000,5230,2022-09-07
+SSA09-RBL,Dharmavaram Silk Contrast,Silk Saree,,Royal Blue,4000,5230,2023-01-22
+SSA10-GRN,Kanchipuram Mango Motif,Silk Saree,,Green,7800,10340,
+SSA10-MAR,Kanchipuram Mango Motif,Silk Saree,,Maroon,7800,10340,2026-11-09
+SSA10-MUS,Kanchipuram Mango Motif,Silk Saree,,Mustard,7800,10340,2026-11-09
+SSA10-PNK,Kanchipuram Mango Motif,Silk Saree,,Pink,7800,10340,2026-11-16
+SSA10-RBL,Kanchipuram Mango Motif,Silk Saree,,Royal Blue,7800,10340,2026-11-09
+VES01-CRM,Cotton Veshti Plain,Veshti,,Cream,900,1320,2026-10-26
+VES01-OFW,Cotton Veshti Plain,Veshti,,Off White,900,1320,2026-11-16
+VES01-WHT,Cotton Veshti Plain,Veshti,,White,900,1320,2026-11-16
+VES02-CRM,Cotton Veshti with Border,Veshti,,Cream,850,1180,2026-11-02
+VES02-OFW,Cotton Veshti with Border,Veshti,,Off White,850,1180,2026-10-19
+VES02-WHT,Cotton Veshti with Border,Veshti,,White,850,1180,2026-11-23
+VES03-CRM,Silk Veshti Zari Border,Veshti,,Cream,1450,2150,2026-11-09
+VES03-OFW,Silk Veshti Zari Border,Veshti,,Off White,1450,2150,2026-11-23
+VES03-WHT,Silk Veshti Zari Border,Veshti,,White,1450,2150,2026-10-12
+VES04-CRM,Ready-made Veshti,Veshti,,Cream,950,1360,2026-10-26
+VES04-OFW,Ready-made Veshti,Veshti,,Off White,950,1360,2026-09-28
+VES04-WHT,Ready-made Veshti,Veshti,,White,950,1360,2026-10-12

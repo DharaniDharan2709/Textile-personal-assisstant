@@ -1,0 +1,822 @@
+{
+  "total_cases": 50,
+  "tool_selection_accuracy_pct": 98.0,
+  "number_correctness_pct": 84.0,
+  "avg_latency_sec": 43.85,
+  "cleaned_test_orders": 3,
+  "breakdown_by_tool": {
+    "get_money_tied_up": {
+      "count": 8,
+      "tool_accuracy_pct": 100.0,
+      "number_correctness_pct": 100.0,
+      "avg_latency_sec": 25.37
+    },
+    "get_slow_stock": {
+      "count": 7,
+      "tool_accuracy_pct": 85.7,
+      "number_correctness_pct": 14.3,
+      "avg_latency_sec": 74.31
+    },
+    "search_products": {
+      "count": 7,
+      "tool_accuracy_pct": 100.0,
+      "number_correctness_pct": 100.0,
+      "avg_latency_sec": 34.63
+    },
+    "forecast_demand": {
+      "count": 8,
+      "tool_accuracy_pct": 100.0,
+      "number_correctness_pct": 75.0,
+      "avg_latency_sec": 44.64
+    },
+    "get_size_color_advice": {
+      "count": 8,
+      "tool_accuracy_pct": 100.0,
+      "number_correctness_pct": 100.0,
+      "avg_latency_sec": 39.29
+    },
+    "get_inventory_groups": {
+      "count": 5,
+      "tool_accuracy_pct": 100.0,
+      "number_correctness_pct": 100.0,
+      "avg_latency_sec": 62.4
+    },
+    "get_sales_alerts": {
+      "count": 4,
+      "tool_accuracy_pct": 100.0,
+      "number_correctness_pct": 100.0,
+      "avg_latency_sec": 37.74
+    },
+    "draft_supplier_order": {
+      "count": 3,
+      "tool_accuracy_pct": 100.0,
+      "number_correctness_pct": 100.0,
+      "avg_latency_sec": 30.91
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "expected_tool": "get_money_tied_up",
+      "question": "How much total money is tied up in our entire shop inventory right now?",
+      "called_tools": [
+        "get_money_tied_up"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        3750650
+      ],
+      "number_correct": true,
+      "latency_sec": 71.3,
+      "reply": "Your entire shop inventory is currently tied up with **Rs 37,50,650**! \ud83d\ude0a"
+    },
+    {
+      "id": 2,
+      "expected_tool": "get_money_tied_up",
+      "question": "How much money is tied up in Silk Sarees right now?",
+      "called_tools": [
+        "get_money_tied_up"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        2271450
+      ],
+      "number_correct": true,
+      "latency_sec": 16.11,
+      "reply": "Right now, Rs 22,71,450 is tied up in Silk Sarees! \ud83d\ude0a"
+    },
+    {
+      "id": 3,
+      "expected_tool": "get_money_tied_up",
+      "question": "What is the current stock value of Cotton Sarees?",
+      "called_tools": [
+        "get_money_tied_up"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        243500
+      ],
+      "number_correct": true,
+      "latency_sec": 12.85,
+      "reply": "The current stock value of Cotton Sarees is Rs 243,500."
+    },
+    {
+      "id": 4,
+      "expected_tool": "get_money_tied_up",
+      "question": "How much capital do we have locked up in Shirts?",
+      "called_tools": [
+        "get_money_tied_up"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        361400
+      ],
+      "number_correct": true,
+      "latency_sec": 18.2,
+      "reply": "Your current shirt inventory is worth **Rs 3,61,400** in locked capital. \ud83d\ude0a"
+    },
+    {
+      "id": 5,
+      "expected_tool": "get_money_tied_up",
+      "question": "Tell me the total stock value for Kurta items.",
+      "called_tools": [
+        "get_money_tied_up"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        372800
+      ],
+      "number_correct": true,
+      "latency_sec": 14.59,
+      "reply": "Your Kurta items are valued at Rs 3,72,800 in stock. \ud83d\ude0a"
+    },
+    {
+      "id": 6,
+      "expected_tool": "get_money_tied_up",
+      "question": "How much money is sitting in Kids Wear inventory?",
+      "called_tools": [
+        "get_money_tied_up"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        308050
+      ],
+      "number_correct": true,
+      "latency_sec": 15.42,
+      "reply": "Your Kids Wear inventory is currently tied up with **Rs 3,08,050**. \ud83d\ude0a"
+    },
+    {
+      "id": 7,
+      "expected_tool": "get_money_tied_up",
+      "question": "What is the total purchase cost value of Veshtis in stock?",
+      "called_tools": [
+        "get_money_tied_up"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        193450
+      ],
+      "number_correct": true,
+      "latency_sec": 14.53,
+      "reply": "The total purchase cost value of Veshtis in stock is **Rs 1,93,450**."
+    },
+    {
+      "id": 8,
+      "expected_tool": "get_money_tied_up",
+      "question": "Give me our total inventory capital value and category breakdown.",
+      "called_tools": [
+        "get_money_tied_up"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        3750650
+      ],
+      "number_correct": true,
+      "latency_sec": 39.94,
+      "reply": "Your total inventory capital is Rs 37,50,650. Here's the breakdown:\n\n- Silk Saree: Rs 22,71,450 (60.6%)\n- Kurta: Rs 3,72,800 (9.9%)\n- Shirt: Rs 3,61,400 (9.6%)\n- Kids Wear: Rs 3,08,050 (8.2%)\n- Cotton Saree: Rs 2,43,500 (6.5%)\n- Veshti: Rs 1,93,450 (5.2%)\n\nLet me know if you'd like to focus on any category! \ud83d\ude0a"
+    },
+    {
+      "id": 9,
+      "expected_tool": "get_slow_stock",
+      "question": "Which items are slow-moving over the last 60 days?",
+      "called_tools": [
+        "get_slow_stock"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        29,
+        179550
+      ],
+      "number_correct": false,
+      "latency_sec": 51.85,
+      "reply": "Here are 10 slow-moving Silk Sarees with 0 sales in the last 60 days (stock > 0), tying up Rs 1,79,550 to Rs 84,000. Top example: Bridal Pattu Heavy Zari (Royal Blue) - Rs 1,79,550. Let me know if you'd like help reordering these! \ud83d\ude0a"
+    },
+    {
+      "id": 10,
+      "expected_tool": "get_slow_stock",
+      "question": "Show me slow stock in the last 30 days with at least 5 pieces in stock.",
+      "called_tools": [
+        "get_slow_stock"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        46,
+        179550
+      ],
+      "number_correct": false,
+      "latency_sec": 90.67,
+      "reply": "Here are 10 slow-moving silk sarees (0 sales in last 30 days, \u22655 stock):  \nTop 3:  \n1. Bridal Pattu Heavy Zari (Royal Blue): 27 pieces, Rs 1,79,550  \n2. Bridal Pattu Heavy Zari (Purple): 25 pieces, Rs 1,66,250  \n3. Bridal Pattu Heavy Zari (Green): 16 pieces, Rs 1,06,400  \nTotal money tied up: Rs 15,89,900"
+    },
+    {
+      "id": 11,
+      "expected_tool": "get_slow_stock",
+      "question": "How much total money is tied up in slow-moving stock over the past 60 days?",
+      "called_tools": [
+        "get_inventory_groups"
+      ],
+      "tool_correct": false,
+      "expected_numbers": [
+        1457400
+      ],
+      "number_correct": false,
+      "latency_sec": 76.92,
+      "reply": "Rs 1,026,900 is currently tied up in slow-moving stock across all categories. This includes items like Kanchipuram Temple Border (Royal Blue) and Kanchipuram Zari Border (Pink) that have sold fewer than 1 saree per week but still have stock on the shelf."
+    },
+    {
+      "id": 12,
+      "expected_tool": "get_slow_stock",
+      "question": "List slow-moving items with at least 10 pieces on the shelf that sold 2 or fewer units in 60 days.",
+      "called_tools": [
+        "get_slow_stock"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        25,
+        179550
+      ],
+      "number_correct": true,
+      "latency_sec": 74.06,
+      "reply": "Here are 10 slow-moving Silk Saree items (\u226510 pieces, \u22642 sales in 60 days), ranked by money tied up:\n\n1. Bridal Pattu Heavy Zari (Royal Blue): 27 pieces | Rs 1,79,550 (0 sales)  \n2. Bridal Pattu Heavy Zari (Purple): 25 pieces | Rs 1,66,250 (0 sales)  \n3. Bridal Pattu Heavy Zari (Green): 16 pieces | Rs 1,06,400 (0 sales)  \n4. Dharmavaram Silk Contrast (Royal Blue): 26 pieces | Rs 1,04,000 (0 sales)  \n5. Bridal Pattu Heavy Zari (Mustard): 15 pieces | Rs 99,750 (0 sales)  \n6. Dharmavaram Silk Contrast (Green): 24 pieces | Rs 96,000 (0 sales)  \n7. Mysore Silk Plain (Pink): 28 pieces | Rs 93,800 (0 sales)  \n8. Mysore Silk Plain (Royal Blue): 27 pieces | Rs 90,450 (1 sale)  \n9. Mysore Silk Plain (Green): 26 pieces | Rs 87,100 (0 sales)  \n10. Dharmavaram Silk Contrast (Mustard): 21 pieces | Rs 84,000 (0 sales)  \n\nLet me know if you'd like help reordering these! \ud83d\ude0a"
+    },
+    {
+      "id": 13,
+      "expected_tool": "get_slow_stock",
+      "question": "Find items with 0 units sold in the last 45 days and at least 8 pieces in stock.",
+      "called_tools": [
+        "get_slow_stock"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        23,
+        179550
+      ],
+      "number_correct": false,
+      "latency_sec": 77.77,
+      "reply": "Found 10 silk sarees with 0 sales in the last 45 days and \u22658 pieces in stock (total money tied up: Rs 13,31,100):\n\n1. Bridal Pattu Heavy Zari (Royal Blue) - Rs 1,79,550  \n2. Bridal Pattu Heavy Zari (Purple) - Rs 1,66,250  \n3. Bridal Pattu Heavy Zari (Green) - Rs 1,06,400  \n4. Dharmavaram Silk Contrast (Royal Blue) - Rs 1,04,000  \n5. Bridal Pattu Heavy Zari (Mustard) - Rs 99,750  \n6. Dharmavaram Silk Contrast (Green) - Rs 96,000  \n7. Mysore Silk Plain (Pink) - Rs 93,800  \n8. Mysore Silk Plain (Royal Blue) - Rs 90,450  \n9. Mysore Silk Plain (Green) - Rs 87,100  \n10. Dharmavaram Silk Contrast (Mustard) - Rs 84,000  \n\nThese sarees have been sitting idle for a while\u2014perfect for a clearance sale or restocking plan! \ud83d\ude0a"
+    },
+    {
+      "id": 14,
+      "expected_tool": "get_slow_stock",
+      "question": "What are the top 5 slow-moving products over the last 90 days with at least 5 units in stock?",
+      "called_tools": [
+        "get_slow_stock"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        27,
+        179550
+      ],
+      "number_correct": false,
+      "latency_sec": 94.65,
+      "reply": "Here are the top 5 slow-moving Silk Sarees with at least 5 units in stock over the last 90 days (0 sales in window):\n\n1. Bridal Pattu Heavy Zari (Royal Blue) - Rs 1,79,550  \n2. Bridal Pattu Heavy Zari (Purple) - Rs 1,66,250  \n3. Bridal Pattu Heavy Zari (Green) - Rs 1,06,400  \n4. Dharmavaram Silk Contrast (Royal Blue) - Rs 1,04,000  \n5. Bridal Pattu Heavy Zari (Mustard) - Rs 99,750  \n\nLet me know if you'd like help with restocking or promotions! \ud83d\ude0a"
+    },
+    {
+      "id": 15,
+      "expected_tool": "get_slow_stock",
+      "question": "Which slow items with at least 15 pieces in stock sold 2 or fewer units in the past 60 days?",
+      "called_tools": [
+        "get_slow_stock"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        19,
+        179550
+      ],
+      "number_correct": false,
+      "latency_sec": 54.25,
+      "reply": "Here are your slow-moving items with \u226515 pieces in stock and \u22642 units sold in the last 60 days (total money tied up: **Rs 12,89,550**):  \n\n1. **SSA08-RBL** (Bridal Pattu Heavy Zari) - \u20b9179,550 (27 pieces, 0 sold)  \n2. **SSA08-PUR** (Bridal Pattu Heavy Zari) - \u20b9166,250 (25 pieces, 0 sold)  \n3. **SSA08-GRN** (Bridal Pattu Heavy Zari) - \u20b9106,400 (16 pieces, 0 sold)  \n4. **SSA09-RBL** (Dharmavaram Silk Contrast) - \u20b9104,000 (26 pieces, 0 sold)  \n\n*All other items (5\u201310) have similar low sales but higher stock. Let me know if you\u2019d like help restocking!* \ud83d\ude0a"
+    },
+    {
+      "id": 16,
+      "expected_tool": "search_products",
+      "question": "Search our catalog for Banarasi Brocade sarees and tell me their stock counts.",
+      "called_tools": [
+        "search_products"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        16
+      ],
+      "number_correct": true,
+      "latency_sec": 24.3,
+      "reply": "Here are the current stock counts for Banarasi Brocade sarees in our Silk Saree category:  \n- Maroon: 16 pieces  \n- Pink: 14 pieces  \n- Green: 11 pieces  \n- Orange: 6 pieces  \n- Mustard: 4 pieces  \n\nLet me know if you'd like help with anything else! \ud83d\ude0a"
+    },
+    {
+      "id": 17,
+      "expected_tool": "search_products",
+      "question": "Do we have Mysore Silk Plain in stock? Show product codes and stock.",
+      "called_tools": [
+        "search_products"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        28
+      ],
+      "number_correct": true,
+      "latency_sec": 19.37,
+      "reply": "We have Mysore Silk Plain in stock across 5 colors! Here's the current stock:  \n- SSA05-PNK (Pink): 28 pieces  \n- SSA05-RBL (Royal Blue): 27 pieces  \n- SSA05-GRN (Green): 26 pieces  \n- SSA05-MAR (Maroon): 18 pieces  \n- SSA05-PUR (Purple): 16 pieces  \n\nAll are Silk Saree items with same purchase price (Rs 3,350) and selling price (Rs 4,590). Let me know if you'd like to check specific colors! \ud83d\ude0a"
+    },
+    {
+      "id": 18,
+      "expected_tool": "search_products",
+      "question": "Look up Silk Veshti Zari Border and tell me how many pieces are in stock.",
+      "called_tools": [
+        "search_products"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        35
+      ],
+      "number_correct": true,
+      "latency_sec": 15.05,
+      "reply": "We have 35 pieces of Silk Veshti Zari Border in Cream, 21 in White, and 13 in Off White stock. \ud83c\udf38"
+    },
+    {
+      "id": 19,
+      "expected_tool": "search_products",
+      "question": "Search for Boys Festive Dhoti Set in our inventory.",
+      "called_tools": [
+        "search_products"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        69
+      ],
+      "number_correct": true,
+      "latency_sec": 63.54,
+      "reply": "Here are the Boys Festive Dhoti Sets we have in stock (10 of 15 matches found):\n\n- **Yellow**:\n  - 4-6Y: 69 pieces | Rs 350 cost / Rs 610 selling\n  - 6-8Y: 33 pieces | Rs 350 cost / Rs 610 selling\n  - 8-10Y: 43 pieces | Rs 350 cost / Rs 610 selling\n  - 10-12Y: 18 pieces | Rs 350 cost / Rs 610 selling\n- **Red**:\n  - 2-4Y: 22 pieces | Rs 350 cost / Rs 610 selling\n  - 4-6Y: 19 pieces | Rs 350 cost / Rs 610 selling\n  - 6-8Y: 22 pieces | Rs 350 cost / Rs 610 selling\n  - 8-10Y: 24 pieces | Rs 350 cost / Rs 610 selling\n  - 10-12Y: 27 pieces | Rs 350 cost / Rs 610 selling\n- **Orange**:\n  - 6-8Y: 30 pieces | Rs 350 cost / Rs 610 selling\n\nAll items are in Kids Wear category. Let me know if you'd like to place an order for any size! \ud83d\ude0a"
+    },
+    {
+      "id": 20,
+      "expected_tool": "search_products",
+      "question": "Find Chettinad Cotton Checks products and their current stock.",
+      "called_tools": [
+        "search_products"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        30
+      ],
+      "number_correct": true,
+      "latency_sec": 17.23,
+      "reply": "Here are the Chettinad Cotton Checks products we have in stock:\n\n- **CSA02-NAV** (Navy): 30 pieces  \n- **CSA02-PNK** (Pink): 16 pieces  \n- **CSA02-GRY** (Grey): 0 pieces (out of stock)  \n- **CSA02-WHT** (White): 0 pieces (out of stock)  \n\nLet me know if you'd like to reorder any of these! \ud83d\ude0a"
+    },
+    {
+      "id": 21,
+      "expected_tool": "search_products",
+      "question": "Search our products for Chikankari Kurta and give the stock numbers.",
+      "called_tools": [
+        "search_products"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        8
+      ],
+      "number_correct": true,
+      "latency_sec": 29.38,
+      "reply": "Here are the current stock levels for Chikankari Kurta items:\n\n- KUR03-CRM-M: 8 pieces  \n- KUR03-NAV-L: 6 pieces  \n- KUR03-BLK-S: 4 pieces  \n- KUR03-BLK-XXL: 4 pieces  \n- KUR03-BLK-XL: 3 pieces  \n- KUR03-CRM-XL: 3 pieces  \n- KUR03-CRM-XXL: 3 pieces  \n- KUR03-NAV-S: 3 pieces  \n- KUR03-NAV-XL: 3 pieces  \n- KUR03-BLK-L: 2 pieces  \n\nLet me know if you'd like help restocking or highlighting best-sellers! \ud83d\ude0a"
+    },
+    {
+      "id": 22,
+      "expected_tool": "search_products",
+      "question": "Look up Half Sleeve Cotton shirts and tell me their stock.",
+      "called_tools": [
+        "search_products"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        46
+      ],
+      "number_correct": true,
+      "latency_sec": 73.55,
+      "reply": "Here's the current stock for Half Sleeve Cotton shirts:  \n- Navy M: 46 pieces  \n- Navy L: 38 pieces  \n- Black L: 17 pieces  \n- Navy S: 13 pieces  \n- Black M: 12 pieces  \n- Navy XL: 11 pieces  \n- Navy XXL: 11 pieces  \n- Grey S: 10 pieces  \n- Black XL: 8 pieces  \n- Grey XL: 8 pieces  \n\nLet me know if you'd like help restocking or tracking sales! \ud83d\ude0a"
+    },
+    {
+      "id": 23,
+      "expected_tool": "forecast_demand",
+      "question": "Forecast demand for SSA04-MAR over the next 4 weeks.",
+      "called_tools": [
+        "forecast_demand"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        13.43
+      ],
+      "number_correct": true,
+      "latency_sec": 27.13,
+      "reply": "Hi there! Your Banarasi Brocade Silk Saree (SSA04-MAR) is doing well\u2014current stock is 16 pieces. Over the next 4 weeks, we expect to sell ~13.43 sarees total (about 3.3 pieces/week). No reorder needed! \ud83c\udf1f A small spike in the third week (Pongal festival) might boost sales slightly, but we\u2019re well-covered. Keep the shine!"
+    },
+    {
+      "id": 24,
+      "expected_tool": "forecast_demand",
+      "question": "What is the 8-week demand forecast and reorder quantity for SSA04-MAR?",
+      "called_tools": [
+        "forecast_demand"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        30.15
+      ],
+      "number_correct": true,
+      "latency_sec": 29.01,
+      "reply": "Your 8-week forecast for SSA04-MAR (Banarasi Brocade Silk Saree) shows a total demand of 30 pieces. We suggest reordering 15 pieces (current stock: 16)."
+    },
+    {
+      "id": 25,
+      "expected_tool": "forecast_demand",
+      "question": "How many units of SHI07-NAV-L are expected to sell in the next 6 weeks?",
+      "called_tools": [
+        "forecast_demand"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        20.31
+      ],
+      "number_correct": true,
+      "latency_sec": 58.44,
+      "reply": "Hi! SHI07-NAV-L (Half Sleeve Cotton) is expected to sell **20.31 units** in the next 6 weeks. We currently have 38 pieces in stock, so no reorder needed! \ud83d\ude0a"
+    },
+    {
+      "id": 26,
+      "expected_tool": "forecast_demand",
+      "question": "Predict 12 weeks of demand for VES03-WHT and tell me the reorder quantity.",
+      "called_tools": [
+        "forecast_demand"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        142.24
+      ],
+      "number_correct": true,
+      "latency_sec": 83.61,
+      "reply": "Hi! For VES03-WHT (Silk Veshti Zari Border), we have 21 pieces in stock. To cover 12 weeks of demand (142.24 units), you should reorder **122 pieces**. This ensures smooth availability for festivals! \ud83d\ude0a"
+    },
+    {
+      "id": 27,
+      "expected_tool": "forecast_demand",
+      "question": "Forecast demand for Short Kurta Daily (KUR04-WHT-M) for the next 4 weeks.",
+      "called_tools": [
+        "forecast_demand"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        25.95
+      ],
+      "number_correct": true,
+      "latency_sec": 49.28,
+      "reply": "Hi! For Short Kurta Daily (KUR04-WHT-M), our forecast shows you\u2019ll need about **26 pieces** over the next 4 weeks. With **73 pieces** currently in stock, **no reorder is needed**! Demand stays steady, with a slight bump in the last week (5.55 units). \ud83d\ude0a"
+    },
+    {
+      "id": 28,
+      "expected_tool": "forecast_demand",
+      "question": "How much demand do you forecast for KID05-YEL-4to6Y over the next 8 weeks?",
+      "called_tools": [
+        "forecast_demand"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        74.37
+      ],
+      "number_correct": false,
+      "latency_sec": 27.82,
+      "reply": "Hey there! For KID05-YEL-4to6Y (Boys Festive Dhoti Set) in Kids Wear, we forecast **74 units** of demand over the next 8 weeks. With your current stock at 69 pieces, we suggest reordering **6 more** to stay ahead of demand. Peak sales hit around January 4th, with a slight dip in the final week! \ud83d\ude0a"
+    },
+    {
+      "id": 29,
+      "expected_tool": "forecast_demand",
+      "question": "Give me a 6-week demand forecast for Handloom Cotton Stripes (CSA05-GRN).",
+      "called_tools": [
+        "forecast_demand"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        25.38
+      ],
+      "number_correct": false,
+      "latency_sec": 35.38,
+      "reply": "Here's your 6-week forecast for Handloom Cotton Stripes (CSA05-GRN):  \n\u2705 Total expected demand: 25 units  \n\ud83d\udd04 Suggested reorder: 9 pieces (to cover 6 weeks)  \n\ud83d\udca1 Key surge: Demand jumps by 1.3x in the last week (Diwali week)  \n\ud83d\udce6 Current stock: 17 pieces (will last ~2 weeks)  \n\nLet me know if you'd like help adjusting the reorder! \ud83d\ude0a"
+    },
+    {
+      "id": 30,
+      "expected_tool": "forecast_demand",
+      "question": "What is the 4-week demand forecast for Mysore Silk Plain (SSA05-PNK)?",
+      "called_tools": [
+        "forecast_demand"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        0.61
+      ],
+      "number_correct": true,
+      "latency_sec": 46.48,
+      "reply": "Hi! Your Mysore Silk Plain (SSA05-PNK) Silk Saree has a low 4-week demand forecast (0.61 units total). Your current stock of 28 pieces covers this\u2014no reorder needed! A small Pongal festival boost is expected next week. \u2728"
+    },
+    {
+      "id": 31,
+      "expected_tool": "get_size_color_advice",
+      "question": "I want to reorder 50 Shirts. How should I split them by size and color?",
+      "called_tools": [
+        "get_size_color_advice"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        50,
+        9
+      ],
+      "number_correct": true,
+      "latency_sec": 52.03,
+      "reply": "Here's your split for 50 Shirts (based on sales data):  \n- Navy (L): 9  \n- Navy (M): 7  \n- Navy (XL): 5  \n- Navy (S): 4  \n- White (L): 3  \n\nTotal: 48 pieces. Add 2 more Navy (L) or White (L) to reach 50! \ud83d\ude0a"
+    },
+    {
+      "id": 32,
+      "expected_tool": "get_size_color_advice",
+      "question": "Plan an order split for 80 Kurtas across sizes and colors.",
+      "called_tools": [
+        "get_size_color_advice"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        80,
+        8
+      ],
+      "number_correct": true,
+      "latency_sec": 69.48,
+      "reply": "Here\u2019s your 80 Kurta order split for best sales:  \n- **White (L)**: 8  \n- **White (M)**: 8  \n- **Maroon (M)**: 7  \n- **Cream (L)**: 6  \n- **White (XL)**: 6  \n- **Maroon (L)**: 6  \n- **Cream (M)**: 6  \n\n*(Total: 80 pieces)* \u2705 Perfect balance for sales! \ud83d\ude0a"
+    },
+    {
+      "id": 33,
+      "expected_tool": "get_size_color_advice",
+      "question": "How should I split an order of 40 Kids Wear pieces by size and color?",
+      "called_tools": [
+        "get_size_color_advice"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        40,
+        2
+      ],
+      "number_correct": true,
+      "latency_sec": 74.6,
+      "reply": "Here\u2019s your optimal split for 40 Kids Wear pieces based on our sales history:  \n- **2 pieces each** for 12 color/size combos (e.g., Red 4-6Y, Yellow 4-6Y, Pink 4-6Y)  \n- **1 piece each** for 15 color/size combos (e.g., Yellow 8-10Y, Pink 2-4Y, Blue 4-6Y)  \nTotal: 40 pieces. This balances popular sizes while avoiding overstock! \ud83d\ude0a"
+    },
+    {
+      "id": 34,
+      "expected_tool": "get_size_color_advice",
+      "question": "Give me a color split for ordering 30 Silk Sarees.",
+      "called_tools": [
+        "get_size_color_advice"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        30,
+        7
+      ],
+      "number_correct": true,
+      "latency_sec": 28.31,
+      "reply": "Here\u2019s your color split for 30 Silk Sarees (based on past sales trends):  \n- Pink: 7 pieces (23.5%)  \n- Maroon: 6 pieces (20.9%)  \n- Mustard: 5 pieces (15.9%)  \n- Green: 5 pieces (14.6%)  \n- Royal Blue: 3 pieces (10.9%)  \n- Purple: 2 pieces (6.8%)  \n- Orange: 2 pieces (5.7%)  \n\n*Note: Sizes not specified in this split.* \ud83d\ude0a"
+    },
+    {
+      "id": 35,
+      "expected_tool": "get_size_color_advice",
+      "question": "Which Shirt colors and sizes sell the most by share percentage?",
+      "called_tools": [
+        "get_size_color_advice"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        52.88
+      ],
+      "number_correct": true,
+      "latency_sec": 26.08,
+      "reply": "Hi there! Based on our latest sales data, here's what's trending for Shirts:\n\n\u2705 **Top Sizes by Share**:\n- Large (L): 31.13%\n- Medium (M): 27.4%\n- Extra Large (XL): 17.43%\n- Small (S): 15.8%\n- XXL: 8.23%\n\n\u2705 **Top Colors by Share**:\n- Navy: 52.88%\n- White: 21.42%\n- Black: 11.14%\n- Grey: 9.56%\n\nThis helps us focus on what customers love most! Let me know if you'd like to adjust stock for these popular options. \ud83d\ude0a"
+    },
+    {
+      "id": 36,
+      "expected_tool": "get_size_color_advice",
+      "question": "What are the most popular colors for Silk Sarees and their share percentages?",
+      "called_tools": [
+        "get_size_color_advice"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        23.5
+      ],
+      "number_correct": true,
+      "latency_sec": 24.12,
+      "reply": "Here are the top 5 most popular Silk Saree colors and their sales share percentages:\n- Pink: 23.5%\n- Maroon: 20.89%\n- Mustard: 15.89%\n- Green: 14.56%\n- Royal Blue: 10.87%"
+    },
+    {
+      "id": 37,
+      "expected_tool": "get_size_color_advice",
+      "question": "Show me the size and color demand percentages for Kurta.",
+      "called_tools": [
+        "get_size_color_advice"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        36.6
+      ],
+      "number_correct": true,
+      "latency_sec": 21.55,
+      "reply": "Here are the historical size and color demand percentages for Kurta:  \n**Sizes**:  \n- M (30.12%)  \n- L (28.94%)  \n- XL (18.15%)  \n- S (14.49%)  \n- XXL (8.31%)  \n\n**Colors**:  \n- White (36.6%)  \n- Maroon (26.24%)  \n- Cream (23.69%)  \n- Green (7.41%)  \n- Navy (4.2%)  \n- Black (1.86%)  \n\nThis helps us plan stock effectively! \ud83d\ude0a"
+    },
+    {
+      "id": 38,
+      "expected_tool": "get_size_color_advice",
+      "question": "What colors and sizes have the highest demand share in Kids Wear?",
+      "called_tools": [
+        "get_size_color_advice"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        24.08
+      ],
+      "number_correct": true,
+      "latency_sec": 18.18,
+      "reply": "For Kids Wear, the top 3 sizes by demand are **4-6Y (26.6%)**, **6-8Y (24.3%)**, and **8-10Y (19.4%)**. The most popular colors are **Red (24.1%)**, **Pink (20.7%)**, and **Yellow (18.2%)**. \ud83d\ude0a"
+    },
+    {
+      "id": 39,
+      "expected_tool": "get_inventory_groups",
+      "question": "Show me the 4-group inventory health summary across Fast Seller, Steady, Slow, and Dead Stock.",
+      "called_tools": [
+        "get_inventory_groups"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        22,
+        28
+      ],
+      "number_correct": true,
+      "latency_sec": 59.9,
+      "reply": "Here's your inventory health summary across all 4 groups:\n\n- **Fast Seller**: 22 items, Rs 3,08,900 tied up (strong sales!)\n- **Steady**: 114 items, Rs 9,65,600 tied up (steady demand)\n- **Slow**: 260 items, Rs 10,26,900 tied up (low movement)\n- **Dead Stock**: 28 items, Rs 14,49,250 tied up (highest value\u2014these Silk Sarees have 0 weekly sales!)\n\nThese Dead Stock items are sitting idle and could be reactivated. Let me know if you'd like help drafting a reorder for them!"
+    },
+    {
+      "id": 40,
+      "expected_tool": "get_inventory_groups",
+      "question": "How many items are in the Fast Seller group and which are the top ones?",
+      "called_tools": [
+        "get_inventory_groups"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        22
+      ],
+      "number_correct": true,
+      "latency_sec": 86.44,
+      "reply": "Hi there! Your Fast Seller group has **22 items**. Top 5 by money tied up:  \n1. Silk Veshti Zari Border (Rs 30,450)  \n2. Short Kurta Daily (White, M) (Rs 29,200)  \n3. Cotton Veshti with Border (Rs 26,350)  \n4. Boys Festive Dhoti Set (Yellow, 4-6Y) (Rs 24,150)  \n5. Short Kurta Daily (Maroon, M) (Rs 20,000)  \n\nThese are your highest-velocity stock items\u2014perfect for quick sales! \ud83d\ude0a"
+    },
+    {
+      "id": 41,
+      "expected_tool": "get_inventory_groups",
+      "question": "Show me the Dead Stock inventory group count and top Dead Stock items.",
+      "called_tools": [
+        "get_inventory_groups"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        28
+      ],
+      "number_correct": true,
+      "latency_sec": 72.61,
+      "reply": "Here's your Dead Stock inventory report:\n\n- **Total items**: 28  \n- **Money tied up**: Rs 14,49,250  \n- **Top 10 Dead Stock items** (by money tied up):  \n  1. SSA08-RBL: Bridal Pattu Heavy Zari (Royal Blue) - Rs 1,79,550  \n  2. SSA08-PUR: Bridal Pattu Heavy Zari (Purple) - Rs 1,66,250  \n  3. SSA08-GRN: Bridal Pattu Heavy Zari (Green) - Rs 1,06,400  \n  4. SSA09-RBL: Dharmavaram Silk Contrast (Royal Blue) - Rs 1,04,000  \n  5. SSA08-MUS: Bridal Pattu Heavy Zari (Mustard) - Rs 99,750  \n\nLet me know if you\u2019d like help reordering these! \ud83d\ude0a"
+    },
+    {
+      "id": 42,
+      "expected_tool": "get_inventory_groups",
+      "question": "How many SKUs are in the Slow inventory group?",
+      "called_tools": [
+        "get_inventory_groups"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        260
+      ],
+      "number_correct": true,
+      "latency_sec": 51.18,
+      "reply": "There are **260 SKUs** in the Slow inventory group."
+    },
+    {
+      "id": 43,
+      "expected_tool": "get_inventory_groups",
+      "question": "Give me the Steady inventory group item count and top items.",
+      "called_tools": [
+        "get_inventory_groups"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        114
+      ],
+      "number_correct": true,
+      "latency_sec": 41.87,
+      "reply": "Your Steady inventory group has 114 items. Top 5 by money tied up:  \n1. Banarasi Brocade (Maroon) - Rs 60,000  \n2. Kanchipuram Mango Motif (Pink) - Rs 54,600  \n3. Banarasi Brocade (Pink) - Rs 52,500  \n4. Silk Veshti Zari Border (Cream) - Rs 50,750  \n5. Kanchipuram Zari Border (Maroon) - Rs 45,300"
+    },
+    {
+      "id": 44,
+      "expected_tool": "get_sales_alerts",
+      "question": "Are there any unusual sales drops or bulk order alerts I should check?",
+      "called_tools": [
+        "get_sales_alerts"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        29,
+        5
+      ],
+      "number_correct": true,
+      "latency_sec": 39.11,
+      "reply": "Hi there! Found 29 unusual sales drops (zero streaks) and 5 bulk order spikes in your inventory. Here are the top 3 most critical ones:  \n\n1. **Cotton Saree**: Handloom Cotton Stripes (CSA05-PNK) \u2013 4 weeks with 0 sales (normally 2.74 units/week)  \n2. **Silk Saree**: Banarasi Brocade (SSA04-GRN) \u2013 4 weeks with 0 sales (normally 1.71 units/week)  \n3. **Kids Wear**: Boys Cotton Shirt (KID01-PNK-4to6Y) \u2013 35 units sold in one week (normally 4.35 units/week)  \n\nThese items need attention \u2013 check stock levels or consider promotions for the slow-moving ones. Let me know if you'd like deeper analysis! \ud83d\ude0a"
+    },
+    {
+      "id": 45,
+      "expected_tool": "get_sales_alerts",
+      "question": "Check how many normally active items have zero-sale streaks right now.",
+      "called_tools": [
+        "get_sales_alerts"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        29
+      ],
+      "number_correct": true,
+      "latency_sec": 16.26,
+      "reply": "Right now, **29 normally active items** have zero-sale streaks (sold 0 units while still in stock). These include items like Handloom Cotton Stripes, Banarasi Brocade, and Boys Festive Dhoti Sets that haven\u2019t moved recently but still have stock on hand. Let me know if you'd like help addressing these! \ud83d\ude0a"
+    },
+    {
+      "id": 46,
+      "expected_tool": "get_sales_alerts",
+      "question": "Were there any unusual single-item bulk order spikes in our sales alerts?",
+      "called_tools": [
+        "get_sales_alerts"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        5
+      ],
+      "number_correct": true,
+      "latency_sec": 43.67,
+      "reply": "Hi there! \ud83d\udc4b We found 5 unusual single-item bulk order spikes in your sales data:  \n\n1. **Boys Cotton Shirt (Kids Wear)** - 35 units sold (2026-09-14) | 30 extra vs normal avg of 4.35  \n2. **Handloom Cotton Stripes (Cotton Saree)** - 33 units sold (2026-03-02) | 28 extra vs normal avg of 3.89  \n3. **Chettinad Cotton Checks (Cotton Saree)** - 30 units sold (2025-12-15) | 26 extra vs normal avg of 3.16  \n4. **Boys Cotton Shirt (Kids Wear)** - 27 units sold (2025-09-29) | 22 extra vs normal avg of 3.06  \n5. **Boys Cotton Shirt (Kids Wear)** - 23 units sold (2025-12-15) | 19 extra vs normal avg of 3.12  \n\nThese are sudden spikes that likely need restocking or inventory planning! Let me know if you'd like help prioritizing them. \ud83d\ude0a"
+    },
+    {
+      "id": 47,
+      "expected_tool": "get_sales_alerts",
+      "question": "Give me a full summary of all zero-streak and bulk-order sales alerts.",
+      "called_tools": [
+        "get_sales_alerts"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        29,
+        5
+      ],
+      "number_correct": true,
+      "latency_sec": 51.92,
+      "reply": "Hi there! Here's your full sales alert summary:  \n\n\ud83d\udd34 **Zero-streaks (29 items)**: Sudden sales drops on in-stock items. Top examples:  \n- Handloom Cotton Stripes (Cotton Saree): 4 weeks of zero sales (normally 2.74 units/week)  \n- Kota Doria Cotton (Cotton Saree): 4 weeks of zero sales (normally 1.78 units/week)  \n- Banarasi Brocade (Silk Saree): 4 weeks of zero sales (normally 1.71 units/week)  \n\n\ud83d\ude80 **Bulk orders (5 items)**: One-off high-volume spikes. Top examples:  \n- Boys Cotton Shirts (Kids Wear): 35 units in 1 week (vs 4.35 avg)  \n- Handloom Cotton Stripes (Cotton Saree): 33 units in 1 week (vs 3.89 avg)  \n\nLet me know if you'd like help actioning these! \ud83d\ude0a"
+    },
+    {
+      "id": 48,
+      "expected_tool": "draft_supplier_order",
+      "question": "Draft a supplier order for 60 Shirts split by size and color.",
+      "called_tools": [
+        "draft_supplier_order"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        60
+      ],
+      "number_correct": true,
+      "latency_sec": 33.39,
+      "reply": "Hi there! Your draft order for 60 Shirts (split across 22 size/color variants) is ready for approval. Total estimated cost: Rs 33,000. Order ID: 4 (pending). Just approve to send this to the supplier! \ud83d\ude0a"
+    },
+    {
+      "id": 49,
+      "expected_tool": "draft_supplier_order",
+      "question": "Draft a supplier purchase order for 25 Silk Sarees.",
+      "called_tools": [
+        "draft_supplier_order"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        25
+      ],
+      "number_correct": true,
+      "latency_sec": 30.73,
+      "reply": "Hi there! \ud83c\udf1f Your draft order for 25 Silk Sarees is ready for approval (Order ID: 5). Here\u2019s the split:\n\n- Pink: 6 pcs  \n- Maroon: 5 pcs  \n- Mustard: 4 pcs  \n- Green: 4 pcs  \n- Royal Blue: 3 pcs  \n- Purple: 2 pcs  \n- Orange: 1 pc  \n\n**Total**: 25 pcs | **Estimated Cost**: Rs 1,41,875  \n\nThis order is pending your approval \u2014 no supplier messages have been sent yet. Just approve and we\u2019ll process it! \u2728"
+    },
+    {
+      "id": 50,
+      "expected_tool": "draft_supplier_order",
+      "question": "Draft a supplier reorder for 15 units of SSA05-PNK.",
+      "called_tools": [
+        "draft_supplier_order"
+      ],
+      "tool_correct": true,
+      "expected_numbers": [
+        15
+      ],
+      "number_correct": true,
+      "latency_sec": 28.61,
+      "reply": "Hi there! Your draft reorder for 15 pieces of Mysore Silk Plain (Pink) in Silk Saree category is ready for approval. Total cost: Rs 50,250. Just confirm with us to send this to the supplier! \ud83d\ude0a"
+    }
+  ]
+}
